@@ -13,6 +13,8 @@ Times: Colombia (America/Bogota, Metricool brand timezone) and Melbourne (AEDT).
 | 2026-12-07 17:45 | Tue 8 Dec 09:45 | STORY | H2 · Carousel 17 teaser | story2_teaser.mp4 |
 | 2026-12-07 21:00 | Tue 8 Dec 13:00 | STORY | H3 · FAQ 02 | story3_faq02.mp4 |
 | 2026-12-08 16:30 | Wed 9 Dec 08:30 | STORY | H1 · Gift or night out (reply) | story1_gift.mp4 |
+| 2026-12-08 20:00 | Wed 9 Dec 12:00 | REEL (draft) | Reel 18 · Small, chosen carefully · Collab @floreceraus | reel18_florecer.mp4 + reel18_cover.png |
+| 2026-12-08 20:15 | Wed 9 Dec 12:15 | STORY | H2 · Reel 18 teaser | story2_teaser.mp4 |
 | 2026-12-08 21:00 | Wed 9 Dec 13:00 | STORY | H3 · FAQ 03 | story3_faq03.mp4 |
 | 2026-12-09 16:30 | Thu 10 Dec 08:30 | STORY | H1 · Party this month, reply PARTY | story1_party.mp4 |
 | 2026-12-09 20:00 | Thu 10 Dec 12:00 | REEL | Reel 19 · Two hours at your event (house) | reel19_twohours.mp4 |
@@ -23,7 +25,7 @@ Times: Colombia (America/Bogota, Metricool brand timezone) and Melbourne (AEDT).
 | 2026-12-10 17:45 | Fri 11 Dec 09:45 | STORY | H2 · Carousel 20 teaser | story2_teaser.mp4 |
 | 2026-12-10 21:00 | Fri 11 Dec 13:00 | STORY | H3 · FAQ 05 | story3_faq05.mp4 |
 
-Pending: Reel 18 Florecer (Wed 9 Dec 12:00 Melbourne = Tue 8 Dec 20:00 Colombia) and its teaser, waiting for new photos and Florecer's approval.
+Reel 18 Florecer is scheduled as a draft until Florecer approves the caption. It uses the gold hoops and the sun earrings only. If new photos arrive, the file is replaced with the same name.
 
 ## DM · PARTY
 dm_party_shotlist.png goes in the DM reply with: "Thanks for commenting! Here's our free end-of-year party shot list. One question: when's your party, and roughly how many people?"

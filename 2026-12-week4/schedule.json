@@ -1,233 +1,263 @@
 [
- {
-  "folder": "mon-07",
-  "publish_cot": "2026-12-06T16:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Mon 7 Dec 08:30",
-  "instagram_type": "STORY",
-  "label": "H1 · Velitas question (reply)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story1_question.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "mon-07",
-  "publish_cot": "2026-12-06T20:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Mon 7 Dec 12:00",
-  "instagram_type": "REEL",
-  "label": "Reel 16 · Velitas",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/reel16_velitas.mp4"
-  ],
-  "caption": "Tonight a lot of Colombian homes in Melbourne will put candles on the windowsill and along the front step. It's Día de las Velitas, the night that opens the Christmas season back home in Colombia.\n\nIt travelled more than 14,000 km to get here, and it looks just as good on a Melbourne street.\n\nIf you're lighting yours tonight, tell us which suburb. We'll put every one on a map in our stories.\n\n#DiaDeLasVelitas #ColombiansInMelbourne #LatinosInMelbourne #MelbourneCommunity",
-  "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/reel16_cover.png",
-  "isAiGenerated": true
- },
- {
-  "folder": "mon-07",
-  "publish_cot": "2026-12-06T20:15:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Mon 7 Dec 12:15",
-  "instagram_type": "STORY",
-  "label": "H2 · Reel 16 teaser",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story2_teaser.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "mon-07",
-  "publish_cot": "2026-12-06T21:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Mon 7 Dec 13:00",
-  "instagram_type": "STORY",
-  "label": "H3 · FAQ 01 (add to highlight FAQ)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story3_faq01.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "tue-08",
-  "publish_cot": "2026-12-07T16:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Tue 8 Dec 08:30",
-  "instagram_type": "STORY",
-  "label": "H1 · Events this month (reply)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story1_events.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "tue-08",
-  "publish_cot": "2026-12-07T17:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Tue 8 Dec 09:30",
-  "instagram_type": "POST",
-  "label": "Carousel 17 · Five shots every event needs",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_01.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_02.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_03.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_04.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_05.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_06.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_07.png"
-  ],
-  "caption": "Whoever organises the end-of-year event is usually the one person missing from every photo.\n\nFive shots worth getting before the night ends: the room before doors open, the first hellos, the talk, the table before it's eaten and the candids once nobody is posing.\n\nPhotos from our day with @tribu.au. Event photography with us starts at AUD 490 for the first two hours.\n\nSend this to whoever's organising yours.\n\n#EndOfYearParty #MelbourneEvents #EventPhotography #CorporateEvents"
- },
- {
-  "folder": "tue-08",
-  "publish_cot": "2026-12-07T17:45:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Tue 8 Dec 09:45",
-  "instagram_type": "STORY",
-  "label": "H2 · Carousel 17 teaser",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story2_teaser.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "tue-08",
-  "publish_cot": "2026-12-07T21:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Tue 8 Dec 13:00",
-  "instagram_type": "STORY",
-  "label": "H3 · FAQ 02",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story3_faq02.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "wed-09",
-  "publish_cot": "2026-12-08T16:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Wed 9 Dec 08:30",
-  "instagram_type": "STORY",
-  "label": "H1 · Gift or night out (reply)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story1_gift.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "wed-09",
-  "publish_cot": "2026-12-08T21:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Wed 9 Dec 13:00",
-  "instagram_type": "STORY",
-  "label": "H3 · FAQ 03",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story3_faq03.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "thu-10",
-  "publish_cot": "2026-12-09T16:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Thu 10 Dec 08:30",
-  "instagram_type": "STORY",
-  "label": "H1 · Party this month, reply PARTY",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story1_party.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "thu-10",
-  "publish_cot": "2026-12-09T20:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Thu 10 Dec 12:00",
-  "instagram_type": "REEL",
-  "label": "Reel 19 · Two hours at your event (house)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_twohours.mp4"
-  ],
-  "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_cover.png",
-  "caption": "Two hours is enough to cover the part of the night people talk about the next day: the doors, the hellos, the talk, the table and the candids once nobody is posing.\n\nWe turned our route into a free shot list you can use on your phone: 12 photos, in order.\n\nEvent photography with us starts at AUD 490 for the first two hours, then AUD 200 for each extra hour.\n\nComment PARTY and we'll send you the shot list.\n\n#MelbourneEvents #EndOfYearParty #EventPhotography #ChristmasParty",
-  "isAiGenerated": true
- },
- {
-  "folder": "thu-10",
-  "publish_cot": "2026-12-09T20:15:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Thu 10 Dec 12:15",
-  "instagram_type": "STORY",
-  "label": "H2 · Reel 19 teaser",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story2_teaser.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "thu-10",
-  "publish_cot": "2026-12-09T21:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Thu 10 Dec 13:00",
-  "instagram_type": "STORY",
-  "label": "H3 · FAQ 04",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story3_faq04.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "fri-11",
-  "publish_cot": "2026-12-10T16:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Fri 11 Dec 08:30",
-  "instagram_type": "STORY",
-  "label": "H1 · January sorted (reply)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story1_january.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "fri-11",
-  "publish_cot": "2026-12-10T17:30:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Fri 11 Dec 09:30",
-  "instagram_type": "POST",
-  "label": "Carousel 20 · Plan January in December (iceberg)",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_01.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_02.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_03.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_04.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_05.png",
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_06.png"
-  ],
-  "caption": "January starts with an empty feed for a lot of small businesses, and the posts are only the tip.\n\nUnderneath sit four things: your three busiest days in January, the one thing you want to sell first, a shoot booked before the holidays and the first two weeks of posts scheduled. Fifteen minutes this week covers it.\n\nSave this and tick it off before the 24th.\n\n#ContentPlanning #MelbourneSmallBusiness #SmallBusinessMelbourne #SocialMediaTips"
- },
- {
-  "folder": "fri-11",
-  "publish_cot": "2026-12-10T17:45:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Fri 11 Dec 09:45",
-  "instagram_type": "STORY",
-  "label": "H2 · Carousel 20 teaser",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story2_teaser.mp4"
-  ],
-  "caption": ""
- },
- {
-  "folder": "fri-11",
-  "publish_cot": "2026-12-10T21:00:00",
-  "timezone": "America/Bogota",
-  "melbourne": "Fri 11 Dec 13:00",
-  "instagram_type": "STORY",
-  "label": "H3 · FAQ 05",
-  "media": [
-   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story3_faq05.mp4"
-  ],
-  "caption": ""
- }
+  {
+    "folder": "mon-07",
+    "publish_cot": "2026-12-06T16:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Mon 7 Dec 08:30",
+    "instagram_type": "STORY",
+    "label": "H1 · Velitas question (reply)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story1_question.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "mon-07",
+    "publish_cot": "2026-12-06T20:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Mon 7 Dec 12:00",
+    "instagram_type": "REEL",
+    "label": "Reel 16 · Velitas",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/reel16_velitas.mp4"
+    ],
+    "caption": "Tonight a lot of Colombian homes in Melbourne will put candles on the windowsill and along the front step. It's Día de las Velitas, the night that opens the Christmas season back home in Colombia.\n\nIt travelled more than 14,000 km to get here, and it looks just as good on a Melbourne street.\n\nIf you're lighting yours tonight, tell us which suburb. We'll put every one on a map in our stories.\n\n#DiaDeLasVelitas #ColombiansInMelbourne #LatinosInMelbourne #MelbourneCommunity",
+    "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/reel16_cover.png",
+    "isAiGenerated": true
+  },
+  {
+    "folder": "mon-07",
+    "publish_cot": "2026-12-06T20:15:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Mon 7 Dec 12:15",
+    "instagram_type": "STORY",
+    "label": "H2 · Reel 16 teaser",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story2_teaser.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "mon-07",
+    "publish_cot": "2026-12-06T21:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Mon 7 Dec 13:00",
+    "instagram_type": "STORY",
+    "label": "H3 · FAQ 01 (add to highlight FAQ)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story3_faq01.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "tue-08",
+    "publish_cot": "2026-12-07T16:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Tue 8 Dec 08:30",
+    "instagram_type": "STORY",
+    "label": "H1 · Events this month (reply)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story1_events.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "tue-08",
+    "publish_cot": "2026-12-07T17:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Tue 8 Dec 09:30",
+    "instagram_type": "POST",
+    "label": "Carousel 17 · Five shots every event needs",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_01.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_02.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_03.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_04.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_05.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_06.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/carousel17_07.png"
+    ],
+    "caption": "Whoever organises the end-of-year event is usually the one person missing from every photo.\n\nFive shots worth getting before the night ends: the room before doors open, the first hellos, the talk, the table before it's eaten and the candids once nobody is posing.\n\nPhotos from our day with @tribu.au. Event photography with us starts at AUD 490 for the first two hours.\n\nSend this to whoever's organising yours.\n\n#EndOfYearParty #MelbourneEvents #EventPhotography #CorporateEvents"
+  },
+  {
+    "folder": "tue-08",
+    "publish_cot": "2026-12-07T17:45:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Tue 8 Dec 09:45",
+    "instagram_type": "STORY",
+    "label": "H2 · Carousel 17 teaser",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story2_teaser.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "tue-08",
+    "publish_cot": "2026-12-07T21:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Tue 8 Dec 13:00",
+    "instagram_type": "STORY",
+    "label": "H3 · FAQ 02",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/tue-08/story3_faq02.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "wed-09",
+    "publish_cot": "2026-12-08T16:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Wed 9 Dec 08:30",
+    "instagram_type": "STORY",
+    "label": "H1 · Gift or night out (reply)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story1_gift.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "wed-09",
+    "publish_cot": "2026-12-08T20:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Wed 9 Dec 12:00 AEDT",
+    "instagram_type": "REEL",
+    "label": "Reel 18 · Small, chosen carefully · Collab @floreceraus (minimal) · DRAFT until Florecer approves",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/reel18_florecer.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/reel18_cover.png",
+    "caption": "A small piece, chosen carefully, says more than a big box.\n\nThese are some of the pieces we photographed for @floreceraus: on ice and a white sweep, lit slowly until each one looked like itself.\n\nWhich one would you give, and who would you give it to?\n\n#MelbourneJewellery #ShopSmallMelbourne #ChristmasGifts #ProductPhotography",
+    "isAiGenerated": true,
+    "collaborators": [
+      "floreceraus"
+    ],
+    "draft": true
+  },
+  {
+    "folder": "wed-09",
+    "publish_cot": "2026-12-08T20:15:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Wed 9 Dec 12:15 AEDT",
+    "instagram_type": "STORY",
+    "label": "H2 · Reel 18 teaser (publish after the reel is live)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story2_teaser.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "wed-09",
+    "publish_cot": "2026-12-08T21:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Wed 9 Dec 13:00",
+    "instagram_type": "STORY",
+    "label": "H3 · FAQ 03",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story3_faq03.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "thu-10",
+    "publish_cot": "2026-12-09T16:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Thu 10 Dec 08:30",
+    "instagram_type": "STORY",
+    "label": "H1 · Party this month, reply PARTY",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story1_party.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "thu-10",
+    "publish_cot": "2026-12-09T20:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Thu 10 Dec 12:00",
+    "instagram_type": "REEL",
+    "label": "Reel 19 · Two hours at your event (house)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_twohours.mp4"
+    ],
+    "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_cover.png",
+    "caption": "Two hours is enough to cover the part of the night people talk about the next day: the doors, the hellos, the talk, the table and the candids once nobody is posing.\n\nWe turned our route into a free shot list you can use on your phone: 12 photos, in order.\n\nEvent photography with us starts at AUD 490 for the first two hours, then AUD 200 for each extra hour.\n\nComment PARTY and we'll send you the shot list.\n\n#MelbourneEvents #EndOfYearParty #EventPhotography #ChristmasParty",
+    "isAiGenerated": true
+  },
+  {
+    "folder": "thu-10",
+    "publish_cot": "2026-12-09T20:15:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Thu 10 Dec 12:15",
+    "instagram_type": "STORY",
+    "label": "H2 · Reel 19 teaser",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story2_teaser.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "thu-10",
+    "publish_cot": "2026-12-09T21:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Thu 10 Dec 13:00",
+    "instagram_type": "STORY",
+    "label": "H3 · FAQ 04",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story3_faq04.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "fri-11",
+    "publish_cot": "2026-12-10T16:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Fri 11 Dec 08:30",
+    "instagram_type": "STORY",
+    "label": "H1 · January sorted (reply)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story1_january.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "fri-11",
+    "publish_cot": "2026-12-10T17:30:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Fri 11 Dec 09:30",
+    "instagram_type": "POST",
+    "label": "Carousel 20 · Plan January in December (iceberg)",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_01.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_02.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_03.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_04.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_05.png",
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_06.png"
+    ],
+    "caption": "January starts with an empty feed for a lot of small businesses, and the posts are only the tip.\n\nUnderneath sit four things: your three busiest days in January, the one thing you want to sell first, a shoot booked before the holidays and the first two weeks of posts scheduled. Fifteen minutes this week covers it.\n\nSave this and tick it off before the 24th.\n\n#ContentPlanning #MelbourneSmallBusiness #SmallBusinessMelbourne #SocialMediaTips"
+  },
+  {
+    "folder": "fri-11",
+    "publish_cot": "2026-12-10T17:45:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Fri 11 Dec 09:45",
+    "instagram_type": "STORY",
+    "label": "H2 · Carousel 20 teaser",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story2_teaser.mp4"
+    ],
+    "caption": ""
+  },
+  {
+    "folder": "fri-11",
+    "publish_cot": "2026-12-10T21:00:00",
+    "timezone": "America/Bogota",
+    "melbourne": "Fri 11 Dec 13:00",
+    "instagram_type": "STORY",
+    "label": "H3 · FAQ 05",
+    "media": [
+      "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story3_faq05.mp4"
+    ],
+    "caption": ""
+  }
 ]
