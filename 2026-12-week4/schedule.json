@@ -141,6 +141,32 @@
  },
  {
   "folder": "thu-10",
+  "publish_cot": "2026-12-09T20:00:00",
+  "timezone": "America/Bogota",
+  "melbourne": "Thu 10 Dec 12:00",
+  "instagram_type": "REEL",
+  "label": "Reel 19 · Two hours at your event (house)",
+  "media": [
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_twohours.mp4"
+  ],
+  "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/reel19_cover.png",
+  "caption": "Two hours is enough to cover the part of the night people talk about the next day: the doors, the hellos, the talk, the table and the candids once nobody is posing.\n\nWe turned our route into a free shot list you can use on your phone: 12 photos, in order.\n\nEvent photography with us starts at AUD 490 for the first two hours, then AUD 200 for each extra hour.\n\nComment PARTY and we'll send you the shot list.\n\n#MelbourneEvents #EndOfYearParty #EventPhotography #ChristmasParty",
+  "isAiGenerated": true
+ },
+ {
+  "folder": "thu-10",
+  "publish_cot": "2026-12-09T20:15:00",
+  "timezone": "America/Bogota",
+  "melbourne": "Thu 10 Dec 12:15",
+  "instagram_type": "STORY",
+  "label": "H2 · Reel 19 teaser",
+  "media": [
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/thu-10/story2_teaser.mp4"
+  ],
+  "caption": ""
+ },
+ {
+  "folder": "thu-10",
   "publish_cot": "2026-12-09T21:00:00",
   "timezone": "America/Bogota",
   "melbourne": "Thu 10 Dec 13:00",
@@ -160,6 +186,35 @@
   "label": "H1 · January sorted (reply)",
   "media": [
    "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story1_january.mp4"
+  ],
+  "caption": ""
+ },
+ {
+  "folder": "fri-11",
+  "publish_cot": "2026-12-10T17:30:00",
+  "timezone": "America/Bogota",
+  "melbourne": "Fri 11 Dec 09:30",
+  "instagram_type": "POST",
+  "label": "Carousel 20 · Plan January in December (iceberg)",
+  "media": [
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_01.png",
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_02.png",
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_03.png",
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_04.png",
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_05.png",
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/carousel20_06.png"
+  ],
+  "caption": "January starts with an empty feed for a lot of small businesses, and the posts are only the tip.\n\nUnderneath sit four things: your three busiest days in January, the one thing you want to sell first, a shoot booked before the holidays and the first two weeks of posts scheduled. Fifteen minutes this week covers it.\n\nSave this and tick it off before the 24th.\n\n#ContentPlanning #MelbourneSmallBusiness #SmallBusinessMelbourne #SocialMediaTips"
+ },
+ {
+  "folder": "fri-11",
+  "publish_cot": "2026-12-10T17:45:00",
+  "timezone": "America/Bogota",
+  "melbourne": "Fri 11 Dec 09:45",
+  "instagram_type": "STORY",
+  "label": "H2 · Carousel 20 teaser",
+  "media": [
+   "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/fri-11/story2_teaser.mp4"
   ],
   "caption": ""
  },

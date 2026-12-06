@@ -15,11 +15,15 @@ Times: Colombia (America/Bogota, Metricool brand timezone) and Melbourne (AEDT).
 | 2026-12-08 16:30 | Wed 9 Dec 08:30 | STORY | H1 · Gift or night out (reply) | story1_gift.mp4 |
 | 2026-12-08 21:00 | Wed 9 Dec 13:00 | STORY | H3 · FAQ 03 | story3_faq03.mp4 |
 | 2026-12-09 16:30 | Thu 10 Dec 08:30 | STORY | H1 · Party this month, reply PARTY | story1_party.mp4 |
+| 2026-12-09 20:00 | Thu 10 Dec 12:00 | REEL | Reel 19 · Two hours at your event (house) | reel19_twohours.mp4 |
+| 2026-12-09 20:15 | Thu 10 Dec 12:15 | STORY | H2 · Reel 19 teaser | story2_teaser.mp4 |
 | 2026-12-09 21:00 | Thu 10 Dec 13:00 | STORY | H3 · FAQ 04 | story3_faq04.mp4 |
 | 2026-12-10 16:30 | Fri 11 Dec 08:30 | STORY | H1 · January sorted (reply) | story1_january.mp4 |
+| 2026-12-10 17:30 | Fri 11 Dec 09:30 | POST | Carousel 20 · Plan January in December (iceberg) | carousel20_01.png, carousel20_02.png, carousel20_03.png, carousel20_04.png, carousel20_05.png, carousel20_06.png |
+| 2026-12-10 17:45 | Fri 11 Dec 09:45 | STORY | H2 · Carousel 20 teaser | story2_teaser.mp4 |
 | 2026-12-10 21:00 | Fri 11 Dec 13:00 | STORY | H3 · FAQ 05 | story3_faq05.mp4 |
 
-Pending (added in the next upload): Reel 18 Florecer (Wed), Reel 19 Two hours (Thu), Carousel 20 Iceberg (Fri) and their teasers.
+Pending: Reel 18 Florecer (Wed 9 Dec 12:00 Melbourne = Tue 8 Dec 20:00 Colombia) and its teaser, waiting for new photos and Florecer's approval.
 
 ## DM · PARTY
 dm_party_shotlist.png goes in the DM reply with: "Thanks for commenting! Here's our free end-of-year party shot list. One question: when's your party, and roughly how many people?"
