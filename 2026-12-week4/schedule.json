@@ -1,21 +1,22 @@
 [
   {
     "folder": "mon-07",
-    "publish_cot": "2026-12-06T16:30:00",
+    "publish_cot": "2026-12-06T22:30:00",
     "timezone": "America/Bogota",
-    "melbourne": "Mon 7 Dec 08:30",
+    "melbourne": "Mon 7 Dec 14:30 AEDT",
     "instagram_type": "STORY",
     "label": "H1 · Velitas question (reply)",
     "media": [
       "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story1_question.mp4"
     ],
-    "caption": ""
+    "caption": "",
+    "note": "Moved on 6 Dec: original slot passed before the files were online"
   },
   {
     "folder": "mon-07",
-    "publish_cot": "2026-12-06T20:00:00",
+    "publish_cot": "2026-12-07T01:30:00",
     "timezone": "America/Bogota",
-    "melbourne": "Mon 7 Dec 12:00",
+    "melbourne": "Mon 7 Dec 17:30 AEDT",
     "instagram_type": "REEL",
     "label": "Reel 16 · Velitas",
     "media": [
@@ -23,31 +24,34 @@
     ],
     "caption": "Tonight a lot of Colombian homes in Melbourne will put candles on the windowsill and along the front step. It's Día de las Velitas, the night that opens the Christmas season back home in Colombia.\n\nIt travelled more than 14,000 km to get here, and it looks just as good on a Melbourne street.\n\nIf you're lighting yours tonight, tell us which suburb. We'll put every one on a map in our stories.\n\n#DiaDeLasVelitas #ColombiansInMelbourne #LatinosInMelbourne #MelbourneCommunity",
     "cover": "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/reel16_cover.png",
-    "isAiGenerated": true
+    "isAiGenerated": true,
+    "note": "Moved on 6 Dec: original slot passed before the files were online"
   },
   {
     "folder": "mon-07",
-    "publish_cot": "2026-12-06T20:15:00",
+    "publish_cot": "2026-12-07T01:45:00",
     "timezone": "America/Bogota",
-    "melbourne": "Mon 7 Dec 12:15",
+    "melbourne": "Mon 7 Dec 17:45 AEDT",
     "instagram_type": "STORY",
     "label": "H2 · Reel 16 teaser",
     "media": [
       "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story2_teaser.mp4"
     ],
-    "caption": ""
+    "caption": "",
+    "note": "Moved on 6 Dec: original slot passed before the files were online"
   },
   {
     "folder": "mon-07",
-    "publish_cot": "2026-12-06T21:00:00",
+    "publish_cot": "2026-12-07T03:30:00",
     "timezone": "America/Bogota",
-    "melbourne": "Mon 7 Dec 13:00",
+    "melbourne": "Mon 7 Dec 19:30 AEDT",
     "instagram_type": "STORY",
     "label": "H3 · FAQ 01 (add to highlight FAQ)",
     "media": [
       "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/mon-07/story3_faq01.mp4"
     ],
-    "caption": ""
+    "caption": "",
+    "note": "Moved on 6 Dec: original slot passed before the files were online"
   },
   {
     "folder": "tue-08",
@@ -143,7 +147,8 @@
     "media": [
       "https://raw.githubusercontent.com/ruanasoulstudio/media/main/2026-12-week4/wed-09/story2_teaser.mp4"
     ],
-    "caption": ""
+    "caption": "",
+    "draft": true
   },
   {
     "folder": "wed-09",
